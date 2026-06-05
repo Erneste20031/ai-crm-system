@@ -1,0 +1,27 @@
+============================================================
+AI CRM SYSTEM - INTELLIGENCE REPORT
+Generated: 2026-06-04 13:32:28
+============================================================
+
+📊 CUSTOMER HEALTH SUMMARY
+----------------------------------------
+  David Wilson: 80% (Healthy)
+  HAGENIMANA Erneste: 50% (At Risk)
+  Mike Brown: 100% (Healthy)
+  Mimi Joyce: 50% (At Risk)
+
+🤖 AI INSIGHTS
+----------------------------------------
+  • 2 Customer(s) Need Attention: Customers HAGENIMANA Erneste, Mimi Joyce have low health scores. Consider reaching out.
+  • ✅ Positive Customer Feedback: 1 positive interaction(s) detected. Great job!
+  • 🏆 Star Customers: Mike Brown is your healthiest customer with 100% score!
+  • 💰 Revenue Insight: Average customer value: $1002.50. Focus on retaining high-value customers.
+
+📈 SENTIMENT ANALYSIS
+----------------------------------------
+  NEUTRAL: 3 interactions (Avg Score: 0)
+  POSITIVE: 1 interactions (Avg Score: 1.0)
+
+============================================================
+End of Report
+============================================================
